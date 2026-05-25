@@ -1,0 +1,86 @@
+
+.KOCHI-SOULTIONS{
+  font-size: 40px;
+}
+
+.think-Positive{
+  font-size: 25px;
+}
+
+.main-content button {
+  font-size: 20px;
+  width: 250px;
+  height: 50px;
+  text-align: center;
+  background-color: #224477;
+  color: white;
+  border: 1px solid silver;
+  border-radius: 10px;
+}
+
+.card-continar {
+  display: grid;
+  grid-template-columns: auto auto;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.card {
+  width: px;
+  height: 160px;
+  border-radius: 10px;
+  border: 1px solid silver;
+  padding: 10px;
+  text-align: center;
+}
+
+.card-title {
+  color: white;
+  border: 1px solid;
+  border-radius: 10px 10px 0 0;
+  background-color: blue;
+  text-align: center;
+}
+
+img.employee-photo {
+  width: 300px;
+}
+
+.bold {
+  font-weight: bold;
+}
+
+
+@media (min-width: 769px){
+  .card-continar{
+    display: flex;
+    margin: 30px;
+  } 
+   
+  img.employee-photo{
+    width: 650px;
+  }
+
+   .grid-continar{
+    display: flex;
+    gap: 1rem;
+  }
+
+  .grid-para{
+    font-size: 25px;
+  }
+
+  .para3{
+    font-size: 25px ;
+  }
+
+  .footer-one{
+    height: 50px;
+   border: 1px solid;
+  }
+
+  .font-25px{
+    font-size: 25px;
+  }
+
+} 
